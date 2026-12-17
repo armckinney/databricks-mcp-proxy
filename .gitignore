@@ -1,0 +1,13 @@
+# Binaries
+/databricks-mcp-proxy
+bin/
+dist/
+
+# Coverage & test artifacts
+coverage.out
+coverage.html
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo

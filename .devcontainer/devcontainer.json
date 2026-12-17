@@ -1,0 +1,58 @@
+{
+	"name": "databricks-mcp-proxy",
+	"dockerComposeFile": [
+		"docker-compose.yaml"
+	],
+	"service": "devcontainer",
+	"workspaceFolder": "/workspaces/databricks-mcp-proxy",
+	"features": {
+		"https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-antigravity.tgz": {},
+		"https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-databricks.tgz": {},
+		"https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-vscode-customizations.tgz": {}
+	},
+	"forwardPorts": [
+		8020
+	],
+	"portsAttributes": {
+		"8020": {
+			"label": "Databricks OAuth",
+			"onAutoForward": "silent",
+			"requireLocalPort": true
+		}
+	},
+	"customizations": {
+		"vscode": {
+			"settings": {
+				"terminal.integrated.profiles.linux": {
+					"bash": {
+						"path": "bash",
+						"icon": "terminal-bash"
+					}
+				},
+				"files.exclude": {
+					"**/dist": true,
+					"**/tmp": true
+				},
+				"[go]": {
+					"editor.formatOnSave": true,
+					"editor.codeActionsOnSave": {
+						"source.organizeImports": "explicit"
+					},
+					"editor.defaultFormatter": "golang.go"
+				},
+				"go.formatTool": "goimports",
+				"go.lintTool": "staticcheck",
+				"[dockerfile]": {
+					"editor.defaultFormatter": "ms-azuretools.vscode-docker",
+					"editor.formatOnSave": false
+				}
+			},
+			"extensions": [
+				"ms-azuretools.vscode-docker",
+				"github.vscode-github-actions",
+				"golang.go",
+				"ms-vscode.makefile-tools"
+			]
+		}
+	}
+}

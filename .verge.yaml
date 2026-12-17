@@ -1,0 +1,17 @@
+# databricks-mcp-proxy Self-Versioning Configuration
+# Uses the local gittag provider to avoid GitHub API race conditions and rate limits.
+
+version_type: vsemver
+
+default:
+  bump_kind: prerelease
+  prerelease_stage: dev
+
+sequence:
+  type: increment
+
+provider:
+  type: gittag
+  gittag:
+    repo_dir: "."
+    include_prerelease: true
