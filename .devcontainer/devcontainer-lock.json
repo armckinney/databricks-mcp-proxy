@@ -1,0 +1,19 @@
+{
+  "features": {
+    "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-antigravity.tgz": {
+      "version": "1.0.0",
+      "resolved": "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-antigravity.tgz",
+      "integrity": "sha256:b3615fe4c3212919b1565af135b76d44070b90c2453ffdc69faee110619d76e6"
+    },
+    "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-databricks.tgz": {
+      "version": "1.0.0",
+      "resolved": "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-databricks.tgz",
+      "integrity": "sha256:be1e07e9354a4466231cc323899e20d8939e241e4a39a89206f6131a815f4b94"
+    },
+    "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-vscode-customizations.tgz": {
+      "version": "1.0.0",
+      "resolved": "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-vscode-customizations.tgz",
+      "integrity": "sha256:ee6511e1f5c49179492d3c7e2104afbf1f3b9b1886943b51dd6f17edac4b0743"
+    }
+  }
+}
