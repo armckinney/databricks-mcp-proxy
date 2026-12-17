@@ -1,6 +1,6 @@
 # `databricks-mcp-proxy`
 
-Generic, zero-Python **stdio ↔ Streamable HTTP MCP proxy** and Go library for connecting coding agents (Antigravity, Claude Code, Codex, Copilot, Cursor) to any Databricks-hosted MCP server using official **Databricks Unified Authentication** (`github.com/databricks/databricks-sdk-go`).
+Generic, zero-dependency **stdio ↔ Streamable HTTP MCP proxy** and Go library for connecting coding agents (Antigravity, Claude Code, Codex, Copilot, Cursor) to any Databricks-hosted MCP server using official **Databricks Unified Authentication** (`github.com/databricks/databricks-sdk-go`).
 
 ## Architecture
 
